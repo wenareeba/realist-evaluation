@@ -1,6 +1,12 @@
 # Changelog
 
-Newest first. Each section lists what a release added.
+Newest first. Each section lists what a release added; the all-versions DOI is 10.5281/zenodo.25123957.
+
+## Version 1.0.1 (2026-12-12)
+
+- Zenodo metadata (`.zenodo.json`), so the archived record carries the course title, the resource type "lesson", keywords and a link to the course website.
+- Citation title set to *Realist Evaluation. Course, Bibliography, Templates and Red Team Protocol* in the README, the course home page and `CITATION.cff`.
+- Zenodo DOIs added: 10.5281/zenodo.25123957 (all versions) and 10.5281/zenodo.25123958 (version 1.0.0). DOI badge on the README; the citation file and the suggested citation point to the all-versions DOI.
 
 ## Version 1.0.0 (2026-12-12)
 
@@ -10,4 +16,4 @@ Newest first. Each section lists what a release added.
 - Five templates: analysis log, programme theory register, evaluation design template, report checklist (RAMESES II items), realist interview guide.
 - A 36-check red team protocol (8 critical) for checking a realist evaluation design or report.
 - Annotated bibliography: 30 sources checked at source, in nine sections, with BibTeX and CSV; an errata page; a verification queue (1 waiting).
-- README, contributing guide, code of conduct, issue forms, pull request template, citation file, Zenodo metadata and licences (CC BY 4.0 for written material, MIT for code).
+- README, contributing guide, code of conduct, issue forms, pull request template, citation file and licences (CC BY 4.0 for written material, MIT for code).

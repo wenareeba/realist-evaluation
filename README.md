@@ -2,6 +2,7 @@
 
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-9a5800.svg)](LICENSE)
 [![Code licence: MIT](https://img.shields.io/badge/code-MIT-24180c.svg)](LICENSE-CODE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25123957.svg)](https://doi.org/10.5281/zenodo.25123957)
 
 A free, page-cited course on Realist Evaluation for evaluators, commissioners, reviewers, students and researchers: eight lessons with reference cards, five templates, a red team protocol for checking a realist evaluation, and a bibliography in which every source has been checked against its publisher page, Crossref record or the issuing body's record.
 
@@ -73,7 +74,9 @@ Corrections and suggestions are welcome. [`CONTRIBUTING.md`](CONTRIBUTING.md) ex
 
 Use the **Cite this repository** button on GitHub, which reads [`CITATION.cff`](CITATION.cff), or:
 
-Wenareeba, Morris. (2026). *Realist Evaluation. Course, Bibliography, Templates and Red Team Protocol*.
+Wenareeba, Morris. (2026). *Realist Evaluation. Course, Bibliography, Templates and Red Team Protocol*. Zenodo. https://doi.org/10.5281/zenodo.25123957
+
+That is the all-versions DOI. It always resolves to the latest version, so cite it unless you need to point to one fixed release.
 
 ## Rights and permissions
 

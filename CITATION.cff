@@ -5,6 +5,14 @@ title: "Realist Evaluation. Course, Bibliography, Templates and Red Team Protoco
 authors:
   - family-names: Wenareeba
     given-names: Morris
+doi: 10.5281/zenodo.25123957
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25123957
+    description: "All versions on Zenodo; resolves to the latest"
+  - type: doi
+    value: 10.5281/zenodo.25123958
+    description: "Version 1.0.0"
 repository-code: "https://github.com/wenareeba/realist-evaluation"
 url: "https://wenareeba.github.io/realist-evaluation/"
 abstract: >-
@@ -22,4 +30,4 @@ keywords:
   - context, mechanism and outcome
 license: CC-BY-4.0
 date-released: "2026-12-12"
-version: "1.0.0"
+version: "1.0.1"
