@@ -13,7 +13,9 @@
    - Sorter: <div data-sorter data-word="..."> with .sort-item[data-answer][data-why] and buttons [data-k].
    - Tabs: <div data-tabs> with buttons [data-panel] and .tab-panel elements.
    - Chooser: <div data-chooser data-multi data-empty> with checkboxes [data-rec] and a .chooser-out element.
-   - Theory builder: <div data-builder data-save> with inputs [data-part] and .builder-out[data-template]. */
+   - Theory builder: <div data-builder data-save> with inputs [data-part] and .builder-out[data-template].
+   - Configuration builder: <div data-config> with selects [data-slot], options carrying [data-why] and one
+     [data-ok] each, a .config-out[data-template], a .config-check button and a .config-fb list. */
 (function () {
   "use strict";
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -277,6 +279,40 @@
         var key = "re-course:" + (bd.dataset.save || "builder") + ":" + p.dataset.part, saved = store(key);
         if (saved) p.value = saved;
         p.addEventListener("input", function () { store(key, p.value); draw(); });
+      });
+      draw();
+    });
+  });
+
+  /* configuration builder: one select per part; the sentence updates as parts are chosen, and the check
+     button explains each choice. Each select has exactly one option marked data-ok. */
+  safe("config", function () {
+    $$("[data-config]").forEach(function (cf) {
+      var sels = $$("select[data-slot]", cf), out = $(".config-out[data-template]", cf), btn = $(".config-check", cf), fb = $(".config-fb", cf);
+      if (!fb) { fb = document.createElement("ul"); fb.className = "config-fb"; cf.appendChild(fb); }
+      fb.setAttribute("aria-live", "polite");
+      function text(s) { var o = s.options[s.selectedIndex]; return o && o.value ? o.textContent : "..."; }
+      function draw() {
+        var v = {}; sels.forEach(function (s) { v[s.dataset.slot] = text(s); });
+        if (out) out.textContent = out.dataset.template.replace(/\{(\w+)\}/g, function (_, k) { return v[k] || "..."; });
+        fb.textContent = "";
+      }
+      sels.forEach(function (s) { s.addEventListener("change", draw); });
+      if (btn) btn.addEventListener("click", function () {
+        fb.textContent = ""; var right = 0, chosen = 0;
+        sels.forEach(function (s) {
+          var o = s.options[s.selectedIndex], li = document.createElement("li"), b = document.createElement("strong");
+          var name = (cf.querySelector('label[for="' + s.id + '"]') || {}).textContent || s.dataset.slot;
+          if (!o || !o.value) { b.textContent = name + ": not chosen yet."; li.appendChild(b); fb.appendChild(li); return; }
+          chosen++; var ok = o.hasAttribute("data-ok"); if (ok) right++;
+          li.className = ok ? "ok" : "miss";
+          b.textContent = name + (ok ? ": fits." : ": not quite.");
+          li.appendChild(b); li.appendChild(document.createTextNode(" " + (o.dataset.why || "")));
+          fb.appendChild(li);
+        });
+        var sum = document.createElement("li"), t = document.createElement("strong");
+        t.textContent = chosen < sels.length ? "Choose every part, then check again." : (right === sels.length ? (cf.dataset.done || "All parts fit.") : right + " of " + sels.length + " parts fit. Change the others and check again.");
+        sum.className = "sum"; sum.appendChild(t); fb.appendChild(sum);
       });
       draw();
     });
