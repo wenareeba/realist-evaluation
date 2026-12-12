@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+type: dataset
+title: "Realist Evaluation: Course, Bibliography, Templates and Red Team Protocol"
+authors:
+  - family-names: Wenareeba
+    given-names: Morris
+repository-code: "https://github.com/wenareeba/realist-evaluation"
+url: "https://wenareeba.github.io/realist-evaluation/"
+abstract: >-
+  A free, page-cited course on Realist Evaluation, an evaluation approach that
+  treats a programme as a theory about how change happens and asks what works,
+  for whom, in what contexts and how: an eight-lesson interactive course with
+  reference cards, a verified annotated bibliography with BibTeX and an errata
+  page, five templates, and a red team protocol for checking a realist
+  evaluation design or report.
+keywords:
+  - Realist Evaluation
+  - monitoring and evaluation
+  - theory-based evaluation
+  - programme theory
+  - context, mechanism and outcome
+license: CC-BY-4.0
+date-released: "2026-12-12"
+version: "1.0.0"

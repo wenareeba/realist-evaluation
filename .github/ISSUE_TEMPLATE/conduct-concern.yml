@@ -1,0 +1,7 @@
+name: Conduct concern
+description: Ask for a private channel to raise a code of conduct concern
+labels: ["conduct"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not give any details here. Submit this form and a community leader will reply with a private way to continue. See the code of conduct for the other reporting routes."
