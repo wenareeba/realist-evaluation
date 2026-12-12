@@ -1,0 +1,28 @@
+{
+  "title": "Realist Evaluation. Course, Bibliography, Templates and Red Team Protocol",
+  "upload_type": "lesson",
+  "description": "<p>A free, page-cited course on Realist Evaluation, an evaluation approach that treats a programme as a theory about how change happens and asks what works, for whom, in what contexts and how. It holds an eight-lesson interactive course with reference cards, quizzes and applied questions; an annotated bibliography of 30 sources, each checked at source, with BibTeX and an errata page; five templates; and a 36-check red team protocol for checking a realist evaluation design or report. Every statement about what a source says is cited to the page, or to the section where only an online-first copy could be checked.</p>",
+  "creators": [
+    {
+      "name": "Wenareeba, Morris"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Realist Evaluation",
+    "monitoring and evaluation",
+    "theory-based evaluation",
+    "programme theory",
+    "context, mechanism and outcome",
+    "evaluation training"
+  ],
+  "notes": "Written content is licensed CC BY 4.0. Code in the repository is licensed MIT; see LICENSE-CODE.",
+  "related_identifiers": [
+    {
+      "identifier": "https://wenareeba.github.io/realist-evaluation/",
+      "relation": "isDocumentedBy",
+      "resource_type": "lesson"
+    }
+  ]
+}

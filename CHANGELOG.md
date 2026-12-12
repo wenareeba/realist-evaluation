@@ -10,4 +10,4 @@ Newest first. Each section lists what a release added.
 - Five templates: analysis log, programme theory register, evaluation design template, report checklist (RAMESES II items), realist interview guide.
 - A 36-check red team protocol (8 critical) for checking a realist evaluation design or report.
 - Annotated bibliography: 30 sources checked at source, in nine sections, with BibTeX and CSV; an errata page; a verification queue (1 waiting).
-- README, contributing guide, code of conduct, issue forms, pull request template, citation file and licences (CC BY 4.0 for written material, MIT for code).
+- README, contributing guide, code of conduct, issue forms, pull request template, citation file, Zenodo metadata and licences (CC BY 4.0 for written material, MIT for code).

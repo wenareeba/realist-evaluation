@@ -71,9 +71,9 @@ Corrections and suggestions are welcome. [`CONTRIBUTING.md`](CONTRIBUTING.md) ex
 
 ## How to cite
 
-Wenareeba, Morris. (2026). *Realist Evaluation*. https://github.com/wenareeba/realist-evaluation
+Use the **Cite this repository** button on GitHub, which reads [`CITATION.cff`](CITATION.cff), or:
 
-[`CITATION.cff`](CITATION.cff) gives the same author and year, with the full title, version and course website. GitHub uses it for its "Cite this repository" button.
+Wenareeba, Morris. (2026). *Realist Evaluation. Course, Bibliography, Templates and Red Team Protocol*.
 
 ## Rights and permissions
 
