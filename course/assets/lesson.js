@@ -12,7 +12,8 @@
    - Pathway explorer: <div data-pathway> with .pw-link[data-panel] buttons and .pw-panel elements.
    - Sorter: <div data-sorter data-word="..."> with .sort-item[data-answer][data-why] and buttons [data-k].
    - Tabs: <div data-tabs> with buttons [data-panel] and .tab-panel elements.
-   - Chooser: <div data-chooser data-multi data-empty> with checkboxes [data-rec] and a .chooser-out element. */
+   - Chooser: <div data-chooser data-multi data-empty> with checkboxes [data-rec] and a .chooser-out element.
+   - Theory builder: <div data-builder data-save> with inputs [data-part] and .builder-out[data-template]. */
 (function () {
   "use strict";
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -260,4 +261,24 @@
   });
   });
 
+
+  /* theory builder: <div data-builder> with inputs [data-part="KEY"] and an output .builder-out[data-template]
+     whose template uses {KEY} placeholders; empty parts show as "...". */
+  safe("builder", function () {
+    $$("[data-builder]").forEach(function (bd) {
+      var parts = $$("[data-part]", bd), outs = $$(".builder-out[data-template]", bd);
+      function draw() {
+        var v = {}; parts.forEach(function (p) { v[p.dataset.part] = p.value.trim(); });
+        outs.forEach(function (o) {
+          o.textContent = o.dataset.template.replace(/\{(\w+)\}/g, function (_, k) { return v[k] || "..."; });
+        });
+      }
+      parts.forEach(function (p) {
+        var key = "re-course:" + (bd.dataset.save || "builder") + ":" + p.dataset.part, saved = store(key);
+        if (saved) p.value = saved;
+        p.addEventListener("input", function () { store(key, p.value); draw(); });
+      });
+      draw();
+    });
+  });
 })();
