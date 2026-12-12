@@ -277,3 +277,17 @@ a:hover { text-decoration-thickness: 2px; }
   .card-grid p, .card-grid li, .card-sources li { font-size: 8.5pt; line-height: 1.3; }
   .card h1 { font-size: 18pt; margin: 2px 0; }
 }
+
+/* Configuration builder */
+.config { margin: 1.5rem 0; padding: 1.25rem 1.5rem; background: var(--paper-alt); border-radius: var(--radius-m); }
+.config label { display: block; margin: .9rem 0 .3rem; font: 600 .9375rem/1.3 var(--text); }
+.config label:first-child { margin-top: 0; }
+.config select { width: 100%; min-height: 44px; padding: .5rem .75rem; border: 1px solid var(--rule-strong); border-radius: var(--radius-s); background: var(--surface); color: var(--ink); font: 400 1rem/1.4 var(--text); }
+.config select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.config .btn { margin-top: 1rem; }
+.config-out { margin: 1rem 0 0; padding: .9rem 1rem; background: var(--accent-wash); border-radius: var(--radius-s); font: 400 1.0625rem/1.5 var(--read) !important; }
+.config-fb { list-style: none; margin: 1rem 0 0; padding: 0; }
+.config-fb li { margin: 0 0 .5rem; padding: .55rem .8rem; border-left: 3px solid var(--rule-strong); font: 400 .9375rem/1.5 var(--text); }
+.config-fb li.ok { border-left-color: var(--accent); }
+.config-fb li.miss { border-left-color: var(--miss); background: var(--miss-wash); }
+.config-fb li.sum { border-left-color: transparent; padding-left: 0; }
