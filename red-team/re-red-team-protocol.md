@@ -28,7 +28,7 @@ Where a check overlaps an item in the RAMESES II reporting standards, the row sa
 
 | # | Check | What a pass looks like | Source |
 |---|---|---|---|
-| **2.1** | **An initial programme theory is stated.** | **The report sets out its ideas about how the programme is expected to cause its outcomes, before it reports what the data showed. See RAMESES II item 4.** | **Wong et al. 2016, p. 7; HM Treasury 2020, p. 9** |
+| **2.1** | **An initial programme theory is stated.** | **The report sets out how it expects the programme to bring about its outcomes, before it reports what the data showed. See RAMESES II item 4.** | **Wong et al. 2016, p. 7; HM Treasury 2020, p. 9** |
 | 2.2 | The report says where the programme theory came from. | The steps used to develop it are reported, so a reader can see how it was built. See RAMESES II item 4. | Wong et al. 2016, p. 7 |
 | 2.3 | The programme theory shapes the evaluation. | The report shows how the theory set the scope, the questions, and what data to collect, from whom and where. See RAMESES II items 4 and 5. | Wong et al. 2016, pp. 7 to 8 |
 | 2.4 | The theory is turned into hypotheses about context, mechanism and outcome. | Each hypothesis links a context, a mechanism and an outcome in one statement. | HM Treasury 2020, p. 9 |
@@ -60,7 +60,7 @@ Where a check overlaps an item in the RAMESES II reporting standards, the row sa
 
 | # | Check | What a pass looks like | Source |
 |---|---|---|---|
-| **5.1** | **The report shows how the data changed the programme theory.** | **It explains how the data were used to develop, support, refute or refine the theory, step by step. See RAMESES II item 13.** | **Wong et al. 2016, pp. 11 to 12** |
+| **5.1** | **The report shows how the data changed the programme theory.** | **It explains, step by step, how the data built up, confirmed, ruled out or revised parts of the theory. See RAMESES II item 13.** | **Wong et al. 2016, pp. 11 to 12** |
 | 5.2 | The analysis looks for patterns across cases or sources. | It identifies configurations that recur within or across data sources. See RAMESES II item 13. | Wong et al. 2016, p. 12 |
 | 5.3 | Changes to the analysis are described. | Where the approach to analysis evolved, the report says how and why. See RAMESES II item 13. | Wong et al. 2016, p. 12 |
 | 5.4 | The report says who took part and what each group contributed. | It reports who took part, what data they gave and how those data were used. See RAMESES II item 14. | Wong et al. 2016, p. 12 |
