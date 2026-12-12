@@ -26,7 +26,7 @@ SECTIONS = [
     ("standards", "Reporting and quality standards"),
     ("development", "Realist Evaluation in international development"),
     ("applications", "Applications"),
-    ("reviews", "Reviews of realist evaluation practice"),
+    ("reviews", "Reviews of Realist Evaluation practice"),
     ("critiques", "Critiques and debate"),
     ("related", "Related approaches"),
 ]
@@ -108,7 +108,7 @@ SOURCES = [
      "BMC Public Health", "10", "", "787", "10.1186/1471-2458-10-787", "", "V", "applications",
      "The companion study by the same team at a second hospital in Ghana. " + READING),
 
-    # Reviews of realist evaluation practice
+    # Reviews of Realist Evaluation practice
     ("marchal2012", "article", "Marchal, B. and van Belle, S. and van Olmen, J. and Hoerée, T. and Kegels, G.", "2012",
      "Is realist evaluation keeping its promise? A review of published empirical studies in the field of health systems research",
      "Evaluation", "18", "2", "192--212", "10.1177/1356389012442444", "", "V", "reviews", READING),

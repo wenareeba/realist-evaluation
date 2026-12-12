@@ -79,7 +79,7 @@ Notes say what each source is for. Where a note reports what a source says, it g
 - Marchal, B., Dedzo, M. and Kegels, G. (2010). Turning around an ailing district hospital: A realist evaluation of strategic changes at Ho Municipal Hospital (Ghana). *BMC Public Health* 10, 787. [doi:10.1186/1471-2458-10-787](https://doi.org/10.1186/1471-2458-10-787)  
   The companion study by the same team at a second hospital in Ghana. Listed as reading; the lessons do not cite it at page level.
 
-## Reviews of realist evaluation practice
+## Reviews of Realist Evaluation practice
 
 - Lemire, S., Kwako, A., Nielsen, S. B., Christie, C. A., Donaldson, S. I. and Leeuw, F. L. (2020). What is this thing called a mechanism? Findings from a review of realist evaluations. *New Directions for Evaluation* 2020(167), 73 to 86. [doi:10.1002/ev.20428](https://doi.org/10.1002/ev.20428)  
   Listed as reading; the lessons do not cite it at page level.

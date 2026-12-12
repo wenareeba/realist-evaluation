@@ -55,7 +55,7 @@ The question it asks is wider than whether a programme worked. In the words of t
 
 ## Quality standards
 
-- **Checked at source.** A source enters the bibliography only after its authors, year, title, journal or publisher, volume, issue, pages and DOI are confirmed on the publisher page, Crossref or the issuing body's record. Sources still being checked wait in the verification queue.
+- **Checked at source.** A source enters the bibliography only after its authors, year, title, journal or publisher, and, where they exist, volume, issue, pages and DOI are confirmed on the publisher page, Crossref or the issuing body's record. Sources still being checked wait in the verification queue.
 - **Cited to the page.** Every statement about what an author says gives the page. Where only an author's manuscript or an online-first copy could be checked, the citation says so: an author accepted manuscript is cited by its own page numbers, marked AAM, and an online-first copy is cited by section. The bibliography notes which sources this applies to.
 - **Short, exact quotations.** A quotation appears only where the exact wording matters. It is word for word, in quotation marks and cited to the page. Everything else is in the course's own words.
 - **Lawful copies only.** Every page citation was checked against a copy from the publisher, an open-access repository or the issuing body. Sources for which no such copy was available are listed as reading and are not cited at page level.
@@ -65,9 +65,15 @@ The question it asks is wider than whether a programme worked. In the words of t
 
 Three free courses in the same format cover related approaches: [Outcome Harvesting](https://wenareeba.github.io/outcome-harvesting/), [Contribution Analysis](https://wenareeba.github.io/contribution-analysis/) and [Process Tracing](https://wenareeba.github.io/process-tracing/).
 
+## Contributing
+
+Corrections and suggestions are welcome. [`CONTRIBUTING.md`](CONTRIBUTING.md) explains how to suggest a source, report a citation error or propose a change, and the standards every change must meet. Everyone taking part is asked to follow the [code of conduct](CODE_OF_CONDUCT.md). Changes are logged in the [changelog](CHANGELOG.md).
+
 ## How to cite
 
 Wenareeba, Morris. (2026). *Realist Evaluation*. https://github.com/wenareeba/realist-evaluation
+
+[`CITATION.cff`](CITATION.cff) gives the same author and year, with the full title, version and course website. GitHub uses it for its "Cite this repository" button.
 
 ## Rights and permissions
 
