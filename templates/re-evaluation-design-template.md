@@ -4,7 +4,7 @@ Use this template to set out a realist evaluation before fieldwork. Fill in each
 
 ## 1. Evaluation questions in realist form
 
-Write the questions the evaluation will answer. Realist questions ask how and why a programme works, for whom, to what extent and in what circumstances, not only whether it works (Wong et al. 2016, p. 8).
+Write the questions the evaluation will answer. Realist questions ask how and why a programme works, who it works for, how far, and under which conditions, not only whether it works (Wong et al. 2016, p. 8).
 
 -
 -
@@ -15,7 +15,7 @@ Describe what the programme consists of, who it targets, who provides it, where 
 
 ## 3. Initial programme theory and where it came from
 
-State how the programme is expected to cause its outcomes (Wong et al. 2016, p. 7). Say where each part of the theory came from: programme documents, staff, earlier research, a review of the literature. Record the initial configurations in `programme-theory-register.csv`.
+State how you expect the programme to bring about its outcomes (Wong et al. 2016, p. 7). Say where each part of the theory came from: programme documents, staff, earlier research, a review of the literature. Record the initial configurations in `programme-theory-register.csv`.
 
 ## 4. Sampling for contrast in context
 
